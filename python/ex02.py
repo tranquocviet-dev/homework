@@ -20,3 +20,5 @@ if idMax is None or idMin is None:
     sys.exit("no value")
 print(arr1[idMax])
 print(arr1[idMin])
+
+
